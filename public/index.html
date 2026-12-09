@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ConnectChat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login" class="login">
+        <h1>ConnectChat</h1>
+        <p>Connect and communicate in real time.</p>
+
+        <form id="join-form">
+            <input id="username" placeholder="Enter username"
+                   maxlength="30" required>
+            <input id="room" placeholder="Enter room name"
+                   maxlength="30" required>
+            <button type="submit">Join Chat</button>
+        </form>
+    </div>
+
+    <div id="chat" class="chat" hidden>
+        <aside class="sidebar">
+            <h2>ConnectChat</h2>
+            <p id="room-name"></p>
+            <h3>Online Users</h3>
+            <ul id="users"></ul>
+        </aside>
+
+        <main class="chat-area">
+            <header>Live Conversation</header>
+            <div id="messages"></div>
+
+            <form id="message-form">
+                <input id="message" placeholder="Type a message..."
+                       maxlength="1000" required>
+                <button type="submit">Send</button>
+            </form>
+        </main>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>
